@@ -1,4 +1,25 @@
+
 # Machine Learning Model Development
+
+**Course:** STINK3024 – Machine Learning
+
+**Academic Session:** Session I 2026/2027 (A261)
+
+**Assignment:** Assignment 2 – Machine Learning Model Development
+
+**Project Title:** Customer Reviews and Satisfaction in Women's Clothing E-Commerce
+
+## Prepared By
+
+| Name | Matric No. |
+|---|---|
+| FATIMAH AZZAHRA BINTI KHAIRANI | 306777 |
+| JUNI DAMIA BINTI MUHAMMAD NOR | 306839 |
+| ALARIJHA A/P AMUTHAN | 306260 |
+
+**Prepared For:** PROF. MADYA DR. FARZANA BINTI KABIR AHMAD
+
+---
 
 ## Project Overview
 
