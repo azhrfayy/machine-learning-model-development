@@ -1,0 +1,6 @@
+Best model based on test Macro F1-score: CNN
+Accuracy: 0.8727
+Macro Precision: 0.7829
+Macro Recall: 0.8226
+Macro F1-score: 0.7999
+ROC-AUC: 0.9128

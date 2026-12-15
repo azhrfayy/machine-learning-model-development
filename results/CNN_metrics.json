@@ -1,0 +1,21 @@
+{
+    "model": "CNN",
+    "metrics": {
+        "Accuracy": 0.8726978046264918,
+        "Macro Precision": 0.7829114221303777,
+        "Macro Recall": 0.8225540627729473,
+        "Macro F1-score": 0.799937770208306,
+        "ROC-AUC": 0.912782969110958
+    },
+    "cv_macro_f1": 0.7991643507234947,
+    "cv_std": 0.009553704595211276,
+    "best_params": {
+        "Embedding Dimension": "128",
+        "Number of Filters": "64",
+        "Kernel Sizes": "(2, 3, 4)",
+        "Dropout": "0.3",
+        "Learning Rate": "0.0005",
+        "Maximum Length": "50",
+        "Class Weighting": "True"
+    }
+}

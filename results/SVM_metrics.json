@@ -1,0 +1,16 @@
+{
+    "model": "SVM",
+    "metrics": {
+        "Accuracy": 0.8514807720642404,
+        "Macro Precision": 0.7607821938540215,
+        "Macro Recall": 0.8501129462437327,
+        "Macro F1-score": 0.7890124693447549,
+        "ROC-AUC": 0.926109601747448
+    },
+    "cv_macro_f1": 0.7994597050420118,
+    "cv_std": 0.008309064551608578,
+    "best_params": {
+        "svm__C": "0.1",
+        "svm__class_weight": "balanced"
+    }
+}

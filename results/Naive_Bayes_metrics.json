@@ -1,0 +1,16 @@
+{
+    "model": "Naive_Bayes",
+    "metrics": {
+        "Accuracy": 0.8245174598497127,
+        "Macro Precision": 0.7363414097817416,
+        "Macro Recall": 0.8380786117560655,
+        "Macro F1-score": 0.7618283896909886,
+        "ROC-AUC": 0.9140185015310653
+    },
+    "cv_macro_f1": 0.7761867810187354,
+    "cv_std": 0.00871436275668721,
+    "best_params": {
+        "nb__alpha": "0.1",
+        "nb__fit_prior": "False"
+    }
+}

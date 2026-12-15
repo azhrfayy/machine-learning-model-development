@@ -1,0 +1,17 @@
+{
+    "model": "Random_Forest",
+    "metrics": {
+        "Accuracy": 0.8629733313687933,
+        "Macro Precision": 0.7706327533017066,
+        "Macro Recall": 0.7548927522746525,
+        "Macro F1-score": 0.7622944337239412,
+        "ROC-AUC": 0.8921363372352457
+    },
+    "cv_macro_f1": 0.7738550335529999,
+    "cv_std": 0.0102332603762759,
+    "best_params": {
+        "rf__class_weight": "balanced",
+        "rf__max_depth": "30",
+        "rf__n_estimators": "100"
+    }
+}

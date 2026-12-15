@@ -1,0 +1,16 @@
+{
+    "model": "DistilBERT",
+    "metrics": {
+        "Accuracy": 0.880359510829527,
+        "Macro Precision": 0.8070146068797757,
+        "Macro Recall": 0.7680422114640437,
+        "Macro F1-score": 0.7850775181101262,
+        "ROC-AUC": 0.9074524038384165
+    },
+    "cv_macro_f1": 0.7784664947948997,
+    "cv_std": 0.0077500368775821685,
+    "best_params": {
+        "C": "10",
+        "class_weight": "None"
+    }
+}
