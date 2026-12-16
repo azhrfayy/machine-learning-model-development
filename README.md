@@ -37,6 +37,28 @@ The project uses the cleaned dataset prepared in Assignment 1. The input feature
 4. DistilBERT – pretrained DistilBERT embeddings with Logistic Regression.
 5. CNN – TensorFlow/Keras text-classification CNN.
 
+
+## Results
+
+### 1. Model Performance Comparison
+
+This figure compares the performance of all five machine learning models based on their evaluation metrics.
+
+![Model Performance Comparison](results/Figure_Model_Performance_Comparison.png)
+
+### 2. Confusion Matrix Comparison
+
+This figure shows the confusion matrices of the five machine learning models to evaluate their classification performance.
+
+![Confusion Matrix Comparison](results/Figure_Confusion_Matrix_Comparison.png)
+
+### 3. ROC Curve Comparison
+
+This figure compares the ROC curves of the five machine learning models to evaluate their ability to distinguish between classes.
+
+![ROC Curve Comparison](results/Figure_ROC_Curve_Comparison.png)
+
+
 ## How to Run
 
 1. Install the packages listed in `requirements.txt`.
